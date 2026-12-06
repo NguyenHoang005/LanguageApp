@@ -55,7 +55,7 @@ LanguageApp/
 * Integrated **VNPay** payment endpoints, including transaction creation, return handling, and IPN webhook verification.
 * Implemented push notification services using **Firebase Cloud Messaging (FCM)**.
 * Developed RESTful APIs and database entities with **Spring Data JPA** and **MySQL**, utilizing **Redis** for caching.
-* *(Cập nhật hoặc bổ sung thêm các tính năng khác bạn đã làm tại đây)*
+
 
 ---
 
